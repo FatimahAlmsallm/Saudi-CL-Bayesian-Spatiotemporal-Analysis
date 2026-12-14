@@ -1,0 +1,859 @@
+﻿Region,Year,Age,Cases
+AlBaha,2014,1 - < 5,1
+AlBaha,2014,10 - < 15,1
+AlBaha,2014,15 - < 45,4
+AlBaha,2014,5 - < 10,3
+AlBaha,2014,<1,0
+AlBaha,2014,≥ 45,4
+AlJouf,2014,1 - < 5,0
+AlJouf,2014,10 - < 15,0
+AlJouf,2014,15 - < 45,3
+AlJouf,2014,5 - < 10,0
+AlJouf,2014,<1,0
+AlJouf,2014,≥ 45,2
+Asir,2014,1 - < 5,16
+Asir,2014,10 - < 15,13
+Asir,2014,15 - < 45,64
+Asir,2014,5 - < 10,17
+Asir,2014,<1,2
+Asir,2014,≥ 45,14
+Eastern,2014,1 - < 5,12
+Eastern,2014,10 - < 15,6
+Eastern,2014,15 - < 45,172
+Eastern,2014,5 - < 10,13
+Eastern,2014,<1,1
+Eastern,2014,≥ 45,26
+Hail,2014,1 - < 5,38
+Hail,2014,10 - < 15,48
+Hail,2014,15 - < 45,223
+Hail,2014,5 - < 10,45
+Hail,2014,<1,12
+Hail,2014,≥ 45,32
+Jazan,2014,1 - < 5,3
+Jazan,2014,10 - < 15,2
+Jazan,2014,15 - < 45,5
+Jazan,2014,5 - < 10,3
+Jazan,2014,<1,2
+Jazan,2014,≥ 45,0
+Madinah,2014,1 - < 5,10
+Madinah,2014,10 - < 15,28
+Madinah,2014,15 - < 45,294
+Madinah,2014,5 - < 10,18
+Madinah,2014,<1,5
+Madinah,2014,≥ 45,53
+Makkah,2014,1 - < 5,3
+Makkah,2014,10 - < 15,9
+Makkah,2014,15 - < 45,18
+Makkah,2014,5 - < 10,3
+Makkah,2014,<1,0
+Makkah,2014,≥ 45,4
+Najran,2014,1 - < 5,5
+Najran,2014,10 - < 15,1
+Najran,2014,15 - < 45,30
+Najran,2014,5 - < 10,7
+Najran,2014,<1,0
+Najran,2014,≥ 45,7
+Northern,2014,1 - < 5,0
+Northern,2014,10 - < 15,0
+Northern,2014,15 - < 45,0
+Northern,2014,5 - < 10,0
+Northern,2014,<1,0
+Northern,2014,≥ 45,0
+Qassim,2014,1 - < 5,57
+Qassim,2014,10 - < 15,72
+Qassim,2014,15 - < 45,322
+Qassim,2014,5 - < 10,70
+Qassim,2014,<1,9
+Qassim,2014,≥ 45,61
+Riyadh,2014,1 - < 5,11
+Riyadh,2014,10 - < 15,10
+Riyadh,2014,15 - < 45,190
+Riyadh,2014,5 - < 10,7
+Riyadh,2014,<1,6
+Riyadh,2014,≥ 45,25
+Tabuk,2014,1 - < 5,1
+Tabuk,2014,10 - < 15,6
+Tabuk,2014,15 - < 45,50
+Tabuk,2014,5 - < 10,4
+Tabuk,2014,<1,0
+Tabuk,2014,≥ 45,7
+AlBaha,2015,1 - < 5,1
+AlBaha,2015,10 - < 15,4
+AlBaha,2015,15 - < 45,6
+AlBaha,2015,5 - < 10,3
+AlBaha,2015,<1,0
+AlBaha,2015,≥ 45,3
+AlJouf,2015,1 - < 5,1
+AlJouf,2015,10 - < 15,0
+AlJouf,2015,15 - < 45,1
+AlJouf,2015,5 - < 10,0
+AlJouf,2015,<1,0
+AlJouf,2015,≥ 45,0
+Asir,2015,1 - < 5,19
+Asir,2015,10 - < 15,36
+Asir,2015,15 - < 45,76
+Asir,2015,5 - < 10,31
+Asir,2015,<1,3
+Asir,2015,≥ 45,27
+Eastern,2015,1 - < 5,8
+Eastern,2015,10 - < 15,8
+Eastern,2015,15 - < 45,169
+Eastern,2015,5 - < 10,6
+Eastern,2015,<1,2
+Eastern,2015,≥ 45,27
+Hail,2015,1 - < 5,20
+Hail,2015,10 - < 15,25
+Hail,2015,15 - < 45,176
+Hail,2015,5 - < 10,21
+Hail,2015,<1,11
+Hail,2015,≥ 45,29
+Jazan,2015,1 - < 5,3
+Jazan,2015,10 - < 15,1
+Jazan,2015,15 - < 45,2
+Jazan,2015,5 - < 10,1
+Jazan,2015,<1,0
+Jazan,2015,≥ 45,0
+Madinah,2015,1 - < 5,1
+Madinah,2015,10 - < 15,3
+Madinah,2015,15 - < 45,161
+Madinah,2015,5 - < 10,6
+Madinah,2015,<1,0
+Madinah,2015,≥ 45,32
+Makkah,2015,1 - < 5,0
+Makkah,2015,10 - < 15,0
+Makkah,2015,15 - < 45,25
+Makkah,2015,5 - < 10,9
+Makkah,2015,<1,1
+Makkah,2015,≥ 45,4
+Najran,2015,1 - < 5,9
+Najran,2015,10 - < 15,13
+Najran,2015,15 - < 45,17
+Najran,2015,5 - < 10,6
+Najran,2015,<1,0
+Najran,2015,≥ 45,9
+Northern,2015,1 - < 5,0
+Northern,2015,10 - < 15,0
+Northern,2015,15 - < 45,0
+Northern,2015,5 - < 10,0
+Northern,2015,<1,0
+Northern,2015,≥ 45,0
+Qassim,2015,1 - < 5,16
+Qassim,2015,10 - < 15,18
+Qassim,2015,15 - < 45,114
+Qassim,2015,5 - < 10,14
+Qassim,2015,<1,4
+Qassim,2015,≥ 45,26
+Riyadh,2015,1 - < 5,5
+Riyadh,2015,10 - < 15,5
+Riyadh,2015,15 - < 45,129
+Riyadh,2015,5 - < 10,9
+Riyadh,2015,<1,1
+Riyadh,2015,≥ 45,25
+Tabuk,2015,1 - < 5,7
+Tabuk,2015,10 - < 15,27
+Tabuk,2015,15 - < 45,59
+Tabuk,2015,5 - < 10,9
+Tabuk,2015,<1,0
+Tabuk,2015,≥ 45,6
+AlBaha,2016,1 - < 5,0
+AlBaha,2016,10 - < 15,2
+AlBaha,2016,15 - < 45,11
+AlBaha,2016,5 - < 10,1
+AlBaha,2016,<1,1
+AlBaha,2016,≥ 45,3
+AlJouf,2016,1 - < 5,0
+AlJouf,2016,10 - < 15,0
+AlJouf,2016,15 - < 45,3
+AlJouf,2016,5 - < 10,0
+AlJouf,2016,<1,0
+AlJouf,2016,≥ 45,0
+Asir,2016,1 - < 5,22
+Asir,2016,10 - < 15,40
+Asir,2016,15 - < 45,85
+Asir,2016,5 - < 10,28
+Asir,2016,<1,3
+Asir,2016,≥ 45,30
+Eastern,2016,1 - < 5,8
+Eastern,2016,10 - < 15,6
+Eastern,2016,15 - < 45,157
+Eastern,2016,5 - < 10,4
+Eastern,2016,<1,1
+Eastern,2016,≥ 45,23
+Hail,2016,1 - < 5,9
+Hail,2016,10 - < 15,4
+Hail,2016,15 - < 45,29
+Hail,2016,5 - < 10,1
+Hail,2016,<1,1
+Hail,2016,≥ 45,7
+Jazan,2016,1 - < 5,0
+Jazan,2016,10 - < 15,2
+Jazan,2016,15 - < 45,4
+Jazan,2016,5 - < 10,1
+Jazan,2016,<1,1
+Jazan,2016,≥ 45,1
+Madinah,2016,1 - < 5,5
+Madinah,2016,10 - < 15,12
+Madinah,2016,15 - < 45,284
+Madinah,2016,5 - < 10,11
+Madinah,2016,<1,0
+Madinah,2016,≥ 45,66
+Makkah,2016,1 - < 5,2
+Makkah,2016,10 - < 15,0
+Makkah,2016,15 - < 45,29
+Makkah,2016,5 - < 10,0
+Makkah,2016,<1,0
+Makkah,2016,≥ 45,5
+Najran,2016,1 - < 5,8
+Najran,2016,10 - < 15,7
+Najran,2016,15 - < 45,21
+Najran,2016,5 - < 10,5
+Najran,2016,<1,1
+Najran,2016,≥ 45,3
+Northern,2016,1 - < 5,0
+Northern,2016,10 - < 15,0
+Northern,2016,15 - < 45,1
+Northern,2016,5 - < 10,0
+Northern,2016,<1,0
+Northern,2016,≥ 45,0
+Qassim,2016,1 - < 5,11
+Qassim,2016,10 - < 15,14
+Qassim,2016,15 - < 45,114
+Qassim,2016,5 - < 10,8
+Qassim,2016,<1,4
+Qassim,2016,≥ 45,21
+Riyadh,2016,1 - < 5,5
+Riyadh,2016,10 - < 15,4
+Riyadh,2016,15 - < 45,90
+Riyadh,2016,5 - < 10,3
+Riyadh,2016,<1,0
+Riyadh,2016,≥ 45,20
+Tabuk,2016,1 - < 5,4
+Tabuk,2016,10 - < 15,11
+Tabuk,2016,15 - < 45,67
+Tabuk,2016,5 - < 10,1
+Tabuk,2016,<1,1
+Tabuk,2016,≥ 45,11
+AlBaha,2017,1 - < 5,1
+AlBaha,2017,10 - < 15,1
+AlBaha,2017,15 - < 45,3
+AlBaha,2017,5 - < 10,0
+AlBaha,2017,<1,0
+AlBaha,2017,≥ 45,4
+AlJouf,2017,1 - < 5,0
+AlJouf,2017,10 - < 15,0
+AlJouf,2017,15 - < 45,1
+AlJouf,2017,5 - < 10,0
+AlJouf,2017,<1,0
+AlJouf,2017,≥ 45,1
+Asir,2017,1 - < 5,15
+Asir,2017,10 - < 15,21
+Asir,2017,15 - < 45,46
+Asir,2017,5 - < 10,18
+Asir,2017,<1,0
+Asir,2017,≥ 45,20
+Eastern,2017,1 - < 5,12
+Eastern,2017,10 - < 15,36
+Eastern,2017,15 - < 45,122
+Eastern,2017,5 - < 10,41
+Eastern,2017,<1,1
+Eastern,2017,≥ 45,40
+Hail,2017,1 - < 5,0
+Hail,2017,10 - < 15,5
+Hail,2017,15 - < 45,38
+Hail,2017,5 - < 10,5
+Hail,2017,<1,0
+Hail,2017,≥ 45,7
+Jazan,2017,1 - < 5,0
+Jazan,2017,10 - < 15,0
+Jazan,2017,15 - < 45,2
+Jazan,2017,5 - < 10,0
+Jazan,2017,<1,0
+Jazan,2017,≥ 45,0
+Madinah,2017,1 - < 5,0
+Madinah,2017,10 - < 15,6
+Madinah,2017,15 - < 45,131
+Madinah,2017,5 - < 10,1
+Madinah,2017,<1,1
+Madinah,2017,≥ 45,22
+Makkah,2017,1 - < 5,3
+Makkah,2017,10 - < 15,8
+Makkah,2017,15 - < 45,46
+Makkah,2017,5 - < 10,7
+Makkah,2017,<1,1
+Makkah,2017,≥ 45,13
+Najran,2017,1 - < 5,4
+Najran,2017,10 - < 15,2
+Najran,2017,15 - < 45,19
+Najran,2017,5 - < 10,3
+Najran,2017,<1,0
+Najran,2017,≥ 45,3
+Northern,2017,1 - < 5,0
+Northern,2017,10 - < 15,0
+Northern,2017,15 - < 45,0
+Northern,2017,5 - < 10,0
+Northern,2017,<1,0
+Northern,2017,≥ 45,1
+Qassim,2017,1 - < 5,4
+Qassim,2017,10 - < 15,8
+Qassim,2017,15 - < 45,79
+Qassim,2017,5 - < 10,12
+Qassim,2017,<1,5
+Qassim,2017,≥ 45,27
+Riyadh,2017,1 - < 5,0
+Riyadh,2017,10 - < 15,3
+Riyadh,2017,15 - < 45,51
+Riyadh,2017,5 - < 10,2
+Riyadh,2017,<1,0
+Riyadh,2017,≥ 45,8
+Tabuk,2017,1 - < 5,2
+Tabuk,2017,10 - < 15,8
+Tabuk,2017,15 - < 45,73
+Tabuk,2017,5 - < 10,6
+Tabuk,2017,<1,0
+Tabuk,2017,≥ 45,8
+AlBaha,2018,1 - < 5,3
+AlBaha,2018,10 - < 15,8
+AlBaha,2018,15 - < 45,8
+AlBaha,2018,5 - < 10,4
+AlBaha,2018,<1,0
+AlBaha,2018,≥ 45,6
+AlJouf,2018,1 - < 5,0
+AlJouf,2018,10 - < 15,0
+AlJouf,2018,15 - < 45,0
+AlJouf,2018,5 - < 10,0
+AlJouf,2018,<1,0
+AlJouf,2018,≥ 45,0
+Asir,2018,1 - < 5,13
+Asir,2018,10 - < 15,24
+Asir,2018,15 - < 45,66
+Asir,2018,5 - < 10,14
+Asir,2018,<1,2
+Asir,2018,≥ 45,22
+Eastern,2018,1 - < 5,5
+Eastern,2018,10 - < 15,5
+Eastern,2018,15 - < 45,107
+Eastern,2018,5 - < 10,5
+Eastern,2018,<1,0
+Eastern,2018,≥ 45,30
+Hail,2018,1 - < 5,4
+Hail,2018,10 - < 15,10
+Hail,2018,15 - < 45,47
+Hail,2018,5 - < 10,5
+Hail,2018,<1,0
+Hail,2018,≥ 45,0
+Jazan,2018,1 - < 5,0
+Jazan,2018,10 - < 15,1
+Jazan,2018,15 - < 45,1
+Jazan,2018,5 - < 10,2
+Jazan,2018,<1,0
+Jazan,2018,≥ 45,2
+Madinah,2018,1 - < 5,4
+Madinah,2018,10 - < 15,5
+Madinah,2018,15 - < 45,115
+Madinah,2018,5 - < 10,7
+Madinah,2018,<1,2
+Madinah,2018,≥ 45,20
+Makkah,2018,1 - < 5,9
+Makkah,2018,10 - < 15,5
+Makkah,2018,15 - < 45,21
+Makkah,2018,5 - < 10,1
+Makkah,2018,<1,3
+Makkah,2018,≥ 45,2
+Najran,2018,1 - < 5,1
+Najran,2018,10 - < 15,0
+Najran,2018,15 - < 45,13
+Najran,2018,5 - < 10,1
+Najran,2018,<1,0
+Najran,2018,≥ 45,3
+Northern,2018,1 - < 5,0
+Northern,2018,10 - < 15,0
+Northern,2018,15 - < 45,0
+Northern,2018,5 - < 10,0
+Northern,2018,<1,0
+Northern,2018,≥ 45,0
+Qassim,2018,1 - < 5,12
+Qassim,2018,10 - < 15,13
+Qassim,2018,15 - < 45,104
+Qassim,2018,5 - < 10,10
+Qassim,2018,<1,3
+Qassim,2018,≥ 45,19
+Riyadh,2018,1 - < 5,2
+Riyadh,2018,10 - < 15,4
+Riyadh,2018,15 - < 45,41
+Riyadh,2018,5 - < 10,0
+Riyadh,2018,<1,0
+Riyadh,2018,≥ 45,17
+Tabuk,2018,1 - < 5,3
+Tabuk,2018,10 - < 15,10
+Tabuk,2018,15 - < 45,69
+Tabuk,2018,5 - < 10,2
+Tabuk,2018,<1,0
+Tabuk,2018,≥ 45,6
+AlBaha,2019,1 - < 5,1
+AlBaha,2019,10 - < 15,1
+AlBaha,2019,15 - < 45,3
+AlBaha,2019,5 - < 10,0
+AlBaha,2019,<1,0
+AlBaha,2019,≥ 45,1
+AlJouf,2019,1 - < 5,0
+AlJouf,2019,10 - < 15,0
+AlJouf,2019,15 - < 45,0
+AlJouf,2019,5 - < 10,0
+AlJouf,2019,<1,0
+AlJouf,2019,≥ 45,0
+Asir,2019,1 - < 5,19
+Asir,2019,10 - < 15,22
+Asir,2019,15 - < 45,80
+Asir,2019,5 - < 10,20
+Asir,2019,<1,1
+Asir,2019,≥ 45,32
+Eastern,2019,1 - < 5,5
+Eastern,2019,10 - < 15,3
+Eastern,2019,15 - < 45,134
+Eastern,2019,5 - < 10,4
+Eastern,2019,<1,0
+Eastern,2019,≥ 45,27
+Hail,2019,1 - < 5,11
+Hail,2019,10 - < 15,5
+Hail,2019,15 - < 45,75
+Hail,2019,5 - < 10,9
+Hail,2019,<1,1
+Hail,2019,≥ 45,12
+Jazan,2019,1 - < 5,0
+Jazan,2019,10 - < 15,1
+Jazan,2019,15 - < 45,8
+Jazan,2019,5 - < 10,2
+Jazan,2019,<1,0
+Jazan,2019,≥ 45,0
+Madinah,2019,1 - < 5,10
+Madinah,2019,10 - < 15,11
+Madinah,2019,15 - < 45,203
+Madinah,2019,5 - < 10,6
+Madinah,2019,<1,1
+Madinah,2019,≥ 45,15
+Makkah,2019,1 - < 5,1
+Makkah,2019,10 - < 15,2
+Makkah,2019,15 - < 45,17
+Makkah,2019,5 - < 10,5
+Makkah,2019,<1,0
+Makkah,2019,≥ 45,7
+Najran,2019,1 - < 5,10
+Najran,2019,10 - < 15,10
+Najran,2019,15 - < 45,28
+Najran,2019,5 - < 10,6
+Najran,2019,<1,1
+Najran,2019,≥ 45,11
+Northern,2019,1 - < 5,0
+Northern,2019,10 - < 15,0
+Northern,2019,15 - < 45,0
+Northern,2019,5 - < 10,0
+Northern,2019,<1,0
+Northern,2019,≥ 45,0
+Qassim,2019,1 - < 5,7
+Qassim,2019,10 - < 15,10
+Qassim,2019,15 - < 45,113
+Qassim,2019,5 - < 10,5
+Qassim,2019,<1,3
+Qassim,2019,≥ 45,32
+Riyadh,2019,1 - < 5,2
+Riyadh,2019,10 - < 15,2
+Riyadh,2019,15 - < 45,25
+Riyadh,2019,5 - < 10,1
+Riyadh,2019,<1,1
+Riyadh,2019,≥ 45,9
+Tabuk,2019,1 - < 5,0
+Tabuk,2019,10 - < 15,2
+Tabuk,2019,15 - < 45,56
+Tabuk,2019,5 - < 10,0
+Tabuk,2019,<1,0
+Tabuk,2019,≥ 45,7
+AlBaha,2020,1 - < 5,0
+AlBaha,2020,10 - < 15,0
+AlBaha,2020,15 - < 45,6
+AlBaha,2020,5 - < 10,2
+AlBaha,2020,<1,0
+AlBaha,2020,≥ 45,5
+AlJouf,2020,1 - < 5,0
+AlJouf,2020,10 - < 15,0
+AlJouf,2020,15 - < 45,0
+AlJouf,2020,5 - < 10,0
+AlJouf,2020,<1,0
+AlJouf,2020,≥ 45,0
+Asir,2020,1 - < 5,10
+Asir,2020,10 - < 15,11
+Asir,2020,15 - < 45,48
+Asir,2020,5 - < 10,14
+Asir,2020,<1,1
+Asir,2020,≥ 45,18
+Eastern,2020,1 - < 5,1
+Eastern,2020,10 - < 15,13
+Eastern,2020,15 - < 45,87
+Eastern,2020,5 - < 10,8
+Eastern,2020,<1,0
+Eastern,2020,≥ 45,19
+Hail,2020,1 - < 5,14
+Hail,2020,10 - < 15,7
+Hail,2020,15 - < 45,83
+Hail,2020,5 - < 10,13
+Hail,2020,<1,0
+Hail,2020,≥ 45,13
+Jazan,2020,1 - < 5,0
+Jazan,2020,10 - < 15,2
+Jazan,2020,15 - < 45,2
+Jazan,2020,5 - < 10,0
+Jazan,2020,<1,0
+Jazan,2020,≥ 45,0
+Madinah,2020,1 - < 5,2
+Madinah,2020,10 - < 15,6
+Madinah,2020,15 - < 45,218
+Madinah,2020,5 - < 10,5
+Madinah,2020,<1,0
+Madinah,2020,≥ 45,31
+Makkah,2020,1 - < 5,1
+Makkah,2020,10 - < 15,1
+Makkah,2020,15 - < 45,9
+Makkah,2020,5 - < 10,1
+Makkah,2020,<1,0
+Makkah,2020,≥ 45,10
+Najran,2020,1 - < 5,2
+Najran,2020,10 - < 15,1
+Najran,2020,15 - < 45,14
+Najran,2020,5 - < 10,3
+Najran,2020,<1,2
+Najran,2020,≥ 45,3
+Northern,2020,1 - < 5,0
+Northern,2020,10 - < 15,0
+Northern,2020,15 - < 45,0
+Northern,2020,5 - < 10,0
+Northern,2020,<1,0
+Northern,2020,≥ 45,0
+Qassim,2020,1 - < 5,17
+Qassim,2020,10 - < 15,17
+Qassim,2020,15 - < 45,192
+Qassim,2020,5 - < 10,20
+Qassim,2020,<1,5
+Qassim,2020,≥ 45,50
+Riyadh,2020,1 - < 5,1
+Riyadh,2020,10 - < 15,2
+Riyadh,2020,15 - < 45,15
+Riyadh,2020,5 - < 10,1
+Riyadh,2020,<1,0
+Riyadh,2020,≥ 45,19
+Tabuk,2020,1 - < 5,1
+Tabuk,2020,10 - < 15,0
+Tabuk,2020,15 - < 45,37
+Tabuk,2020,5 - < 10,0
+Tabuk,2020,<1,1
+Tabuk,2020,≥ 45,3
+AlBaha,2021,1 - < 5,1
+AlBaha,2021,10 - < 15,2
+AlBaha,2021,15 - < 45,5
+AlBaha,2021,5 - < 10,1
+AlBaha,2021,<1,0
+AlBaha,2021,≥ 45,0
+AlJouf,2021,1 - < 5,0
+AlJouf,2021,10 - < 15,0
+AlJouf,2021,15 - < 45,0
+AlJouf,2021,5 - < 10,0
+AlJouf,2021,<1,0
+AlJouf,2021,≥ 45,0
+Asir,2021,1 - < 5,10
+Asir,2021,10 - < 15,6
+Asir,2021,15 - < 45,35
+Asir,2021,5 - < 10,11
+Asir,2021,<1,0
+Asir,2021,≥ 45,13
+Eastern,2021,1 - < 5,1
+Eastern,2021,10 - < 15,7
+Eastern,2021,15 - < 45,44
+Eastern,2021,5 - < 10,3
+Eastern,2021,<1,0
+Eastern,2021,≥ 45,22
+Hail,2021,1 - < 5,8
+Hail,2021,10 - < 15,8
+Hail,2021,15 - < 45,51
+Hail,2021,5 - < 10,14
+Hail,2021,<1,2
+Hail,2021,≥ 45,19
+Jazan,2021,1 - < 5,1
+Jazan,2021,10 - < 15,1
+Jazan,2021,15 - < 45,3
+Jazan,2021,5 - < 10,1
+Jazan,2021,<1,0
+Jazan,2021,≥ 45,2
+Madinah,2021,1 - < 5,9
+Madinah,2021,10 - < 15,7
+Madinah,2021,15 - < 45,107
+Madinah,2021,5 - < 10,9
+Madinah,2021,<1,1
+Madinah,2021,≥ 45,14
+Makkah,2021,1 - < 5,4
+Makkah,2021,10 - < 15,4
+Makkah,2021,15 - < 45,12
+Makkah,2021,5 - < 10,3
+Makkah,2021,<1,0
+Makkah,2021,≥ 45,11
+Najran,2021,1 - < 5,1
+Najran,2021,10 - < 15,0
+Najran,2021,15 - < 45,11
+Najran,2021,5 - < 10,0
+Najran,2021,<1,0
+Najran,2021,≥ 45,4
+Northern,2021,1 - < 5,0
+Northern,2021,10 - < 15,0
+Northern,2021,15 - < 45,0
+Northern,2021,5 - < 10,0
+Northern,2021,<1,0
+Northern,2021,≥ 45,0
+Qassim,2021,1 - < 5,3
+Qassim,2021,10 - < 15,3
+Qassim,2021,15 - < 45,36
+Qassim,2021,5 - < 10,3
+Qassim,2021,<1,1
+Qassim,2021,≥ 45,19
+Riyadh,2021,1 - < 5,0
+Riyadh,2021,10 - < 15,0
+Riyadh,2021,15 - < 45,15
+Riyadh,2021,5 - < 10,0
+Riyadh,2021,<1,0
+Riyadh,2021,≥ 45,2
+Tabuk,2021,1 - < 5,2
+Tabuk,2021,10 - < 15,0
+Tabuk,2021,15 - < 45,42
+Tabuk,2021,5 - < 10,0
+Tabuk,2021,<1,0
+Tabuk,2021,≥ 45,6
+AlBaha,2022,1 - < 5,1
+AlBaha,2022,10 - < 15,3
+AlBaha,2022,15 - < 45,4
+AlBaha,2022,5 - < 10,1
+AlBaha,2022,<1,0
+AlBaha,2022,≥ 45,1
+AlJouf,2022,1 - < 5,0
+AlJouf,2022,10 - < 15,0
+AlJouf,2022,15 - < 45,0
+AlJouf,2022,5 - < 10,0
+AlJouf,2022,<1,0
+AlJouf,2022,≥ 45,0
+Asir,2022,1 - < 5,11
+Asir,2022,10 - < 15,16
+Asir,2022,15 - < 45,25
+Asir,2022,5 - < 10,19
+Asir,2022,<1,2
+Asir,2022,≥ 45,20
+Eastern,2022,1 - < 5,2
+Eastern,2022,10 - < 15,1
+Eastern,2022,15 - < 45,47
+Eastern,2022,5 - < 10,3
+Eastern,2022,<1,0
+Eastern,2022,≥ 45,18
+Hail,2022,1 - < 5,2
+Hail,2022,10 - < 15,5
+Hail,2022,15 - < 45,58
+Hail,2022,5 - < 10,4
+Hail,2022,<1,1
+Hail,2022,≥ 45,18
+Jazan,2022,1 - < 5,1
+Jazan,2022,10 - < 15,0
+Jazan,2022,15 - < 45,1
+Jazan,2022,5 - < 10,0
+Jazan,2022,<1,0
+Jazan,2022,≥ 45,0
+Madinah,2022,1 - < 5,1
+Madinah,2022,10 - < 15,2
+Madinah,2022,15 - < 45,45
+Madinah,2022,5 - < 10,4
+Madinah,2022,<1,0
+Madinah,2022,≥ 45,7
+Makkah,2022,1 - < 5,1
+Makkah,2022,10 - < 15,2
+Makkah,2022,15 - < 45,4
+Makkah,2022,5 - < 10,2
+Makkah,2022,<1,0
+Makkah,2022,≥ 45,2
+Najran,2022,1 - < 5,5
+Najran,2022,10 - < 15,5
+Najran,2022,15 - < 45,20
+Najran,2022,5 - < 10,6
+Najran,2022,<1,1
+Najran,2022,≥ 45,5
+Northern,2022,1 - < 5,0
+Northern,2022,10 - < 15,0
+Northern,2022,15 - < 45,0
+Northern,2022,5 - < 10,0
+Northern,2022,<1,0
+Northern,2022,≥ 45,0
+Qassim,2022,1 - < 5,7
+Qassim,2022,10 - < 15,5
+Qassim,2022,15 - < 45,71
+Qassim,2022,5 - < 10,6
+Qassim,2022,<1,1
+Qassim,2022,≥ 45,15
+Riyadh,2022,1 - < 5,3
+Riyadh,2022,10 - < 15,0
+Riyadh,2022,15 - < 45,8
+Riyadh,2022,5 - < 10,0
+Riyadh,2022,<1,0
+Riyadh,2022,≥ 45,2
+Tabuk,2022,1 - < 5,1
+Tabuk,2022,10 - < 15,0
+Tabuk,2022,15 - < 45,23
+Tabuk,2022,5 - < 10,1
+Tabuk,2022,<1,2
+Tabuk,2022,≥ 45,7
+AlBaha,2023,1 - < 5,0
+AlBaha,2023,10 - < 15,0
+AlBaha,2023,15 - < 45,6
+AlBaha,2023,5 - < 10,1
+AlBaha,2023,<1,0
+AlBaha,2023,≥ 45,0
+AlJouf,2023,1 - < 5,0
+AlJouf,2023,10 - < 15,0
+AlJouf,2023,15 - < 45,0
+AlJouf,2023,5 - < 10,0
+AlJouf,2023,<1,0
+AlJouf,2023,≥ 45,0
+Asir,2023,1 - < 5,17
+Asir,2023,10 - < 15,21
+Asir,2023,15 - < 45,71
+Asir,2023,5 - < 10,22
+Asir,2023,<1,1
+Asir,2023,≥ 45,25
+Eastern,2023,1 - < 5,5
+Eastern,2023,10 - < 15,3
+Eastern,2023,15 - < 45,76
+Eastern,2023,5 - < 10,5
+Eastern,2023,<1,0
+Eastern,2023,≥ 45,24
+Hail,2023,1 - < 5,5
+Hail,2023,10 - < 15,15
+Hail,2023,15 - < 45,82
+Hail,2023,5 - < 10,11
+Hail,2023,<1,1
+Hail,2023,≥ 45,34
+Jazan,2023,1 - < 5,0
+Jazan,2023,10 - < 15,0
+Jazan,2023,15 - < 45,1
+Jazan,2023,5 - < 10,0
+Jazan,2023,<1,0
+Jazan,2023,≥ 45,2
+Madinah,2023,1 - < 5,15
+Madinah,2023,10 - < 15,11
+Madinah,2023,15 - < 45,247
+Madinah,2023,5 - < 10,22
+Madinah,2023,<1,0
+Madinah,2023,≥ 45,22
+Makkah,2023,1 - < 5,0
+Makkah,2023,10 - < 15,0
+Makkah,2023,15 - < 45,4
+Makkah,2023,5 - < 10,1
+Makkah,2023,<1,0
+Makkah,2023,≥ 45,5
+Najran,2023,1 - < 5,5
+Najran,2023,10 - < 15,3
+Najran,2023,15 - < 45,8
+Najran,2023,5 - < 10,10
+Najran,2023,<1,1
+Najran,2023,≥ 45,6
+Northern,2023,1 - < 5,0
+Northern,2023,10 - < 15,0
+Northern,2023,15 - < 45,1
+Northern,2023,5 - < 10,0
+Northern,2023,<1,0
+Northern,2023,≥ 45,0
+Qassim,2023,1 - < 5,1
+Qassim,2023,10 - < 15,6
+Qassim,2023,15 - < 45,70
+Qassim,2023,5 - < 10,9
+Qassim,2023,<1,1
+Qassim,2023,≥ 45,33
+Riyadh,2023,1 - < 5,2
+Riyadh,2023,10 - < 15,5
+Riyadh,2023,15 - < 45,16
+Riyadh,2023,5 - < 10,1
+Riyadh,2023,<1,0
+Riyadh,2023,≥ 45,4
+Tabuk,2023,1 - < 5,2
+Tabuk,2023,10 - < 15,1
+Tabuk,2023,15 - < 45,27
+Tabuk,2023,5 - < 10,1
+Tabuk,2023,<1,0
+Tabuk,2023,≥ 45,7
+AlBaha,2024,1 - < 5,2
+AlBaha,2024,10 - < 15,1
+AlBaha,2024,15 - < 45,5
+AlBaha,2024,5 - < 10,2
+AlBaha,2024,<1,0
+AlBaha,2024,≥ 45,2
+AlJouf,2024,1 - < 5,0
+AlJouf,2024,10 - < 15,0
+AlJouf,2024,15 - < 45,0
+AlJouf,2024,5 - < 10,0
+AlJouf,2024,<1,0
+AlJouf,2024,≥ 45,0
+Asir,2024,1 - < 5,11
+Asir,2024,10 - < 15,19
+Asir,2024,15 - < 45,47
+Asir,2024,5 - < 10,18
+Asir,2024,<1,0
+Asir,2024,≥ 45,21
+Eastern,2024,1 - < 5,1
+Eastern,2024,10 - < 15,6
+Eastern,2024,15 - < 45,70
+Eastern,2024,5 - < 10,0
+Eastern,2024,<1,1
+Eastern,2024,≥ 45,28
+Hail,2024,1 - < 5,9
+Hail,2024,10 - < 15,10
+Hail,2024,15 - < 45,68
+Hail,2024,5 - < 10,6
+Hail,2024,<1,4
+Hail,2024,≥ 45,25
+Jazan,2024,1 - < 5,0
+Jazan,2024,10 - < 15,3
+Jazan,2024,15 - < 45,4
+Jazan,2024,5 - < 10,1
+Jazan,2024,<1,0
+Jazan,2024,≥ 45,0
+Madinah,2024,1 - < 5,3
+Madinah,2024,10 - < 15,2
+Madinah,2024,15 - < 45,70
+Madinah,2024,5 - < 10,3
+Madinah,2024,<1,0
+Madinah,2024,≥ 45,5
+Makkah,2024,1 - < 5,1
+Makkah,2024,10 - < 15,0
+Makkah,2024,15 - < 45,1
+Makkah,2024,5 - < 10,0
+Makkah,2024,<1,2
+Makkah,2024,≥ 45,3
+Najran,2024,1 - < 5,1
+Najran,2024,10 - < 15,0
+Najran,2024,15 - < 45,0
+Najran,2024,5 - < 10,0
+Najran,2024,<1,0
+Najran,2024,≥ 45,0
+Northern,2024,1 - < 5,0
+Northern,2024,10 - < 15,0
+Northern,2024,15 - < 45,0
+Northern,2024,5 - < 10,0
+Northern,2024,<1,0
+Northern,2024,≥ 45,0
+Qassim,2024,1 - < 5,12
+Qassim,2024,10 - < 15,10
+Qassim,2024,15 - < 45,106
+Qassim,2024,5 - < 10,12
+Qassim,2024,<1,0
+Qassim,2024,≥ 45,35
+Riyadh,2024,1 - < 5,0
+Riyadh,2024,10 - < 15,0
+Riyadh,2024,15 - < 45,17
+Riyadh,2024,5 - < 10,1
+Riyadh,2024,<1,0
+Riyadh,2024,≥ 45,11
+Tabuk,2024,1 - < 5,2
+Tabuk,2024,10 - < 15,1
+Tabuk,2024,15 - < 45,30
+Tabuk,2024,5 - < 10,2
+Tabuk,2024,<1,0
+Tabuk,2024,≥ 45,8
